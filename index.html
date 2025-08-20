@@ -1,0 +1,84 @@
+<html>
+
+<head>
+
+
+    <meta name="viewport">
+    <title>CRUDS System</title>
+
+
+<link rel="stylesheet" href="style/bootstrap.min.css">
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-center">CRUDS System</h1>
+        <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="productName" placeholder="product Name">
+            <label for="productName">product Name</label>
+          </div>
+          <div class="form-floating mb-1">
+            <input type="email" class="form-control" id="productPrice" placeholder="product Price">
+            <label for="productPrice">product Price</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="email" class="form-control" id="productCategory" placeholder="product Category">
+            <label for="productCategory">product Category</label>
+          </div>
+          <div class="form-floating mb-3">
+           <textarea name="product Description" type="email" class="form-control" id="productDescription" placeholder="product Description"></textarea>
+            <label for="productDescription">product Description"</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="file" class="form-control" id="productImage" placeholder="product Image">
+            <label for="productImage">product Image</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input   oninput="productSearch()"  type="search" class="form-control" id="productSearch" placeholder="search">
+            <label for="productSearch">search</label>
+          </div>
+
+          <div class="text-center">
+            <button  onclick="addProduct()"  class="btn  btn-info   w-100 mb-3 " type="submit"> add product</button>
+            <button  onclick="ubdateProduct()"  class="btn  btn-warning   w-100 mb-3 " type="submit">Ubdate product</button>
+
+
+          </div>
+          <div class="container">
+            <div class="row"    id="display">
+                
+
+
+
+
+            </div>
+            
+         
+
+
+
+
+          </div>
+
+
+
+
+
+    </div>
+    
+   
+
+   
+
+
+
+    
+
+
+    <script src="js/index.js"></script>
+</body>
+
+
+
+
+</html>
